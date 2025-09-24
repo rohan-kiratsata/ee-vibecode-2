@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Engineering Space Shooter</title>
+  <link rel="stylesheet" href="./style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+  <canvas id="game"></canvas>
+
+  <div id="hud">
+    <div class="hud-row"><span>Score:</span> <span id="score">0</span></div>
+    <div class="hud-row"><span>Power-Up:</span> <span id="powerup">None</span></div>
+    <div class="hud-row"><span>System Integrity:</span> <span id="integrity">Stable</span></div>
+  </div>
+
+  <div id="overlay" class="hidden">
+    <div id="overlay-text"></div>
+    <div class="sub">Press Enter to start</div>
+  </div>
+
+  <script src="./main.js" defer></script>
+</body>
+</html>
+
